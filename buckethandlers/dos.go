@@ -37,7 +37,7 @@ func (d *DigitalOceanSpaces) Upload(c echo.Context, uploadID string, name string
 	}
 
 	if !bucketExists {
-		return "", fmt.Errorf(fmt.Sprintf("Bucket '%s' does not exist", d.BucketName))
+		return "", fmt.Errorf("Bucket '%s' does not exist", d.BucketName)
 	}
 
 	objectName := fmt.Sprintf("%s/%s", uploadID, name)
